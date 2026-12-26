@@ -1,6 +1,18 @@
+<div align="center">
+
 # AppCatalogKit
 
 **The platform layer behind an app storefront — catalog, search, charts, reviews, and privacy labels — as a dependency-free Swift package.**
+
+[![Swift](https://img.shields.io/badge/Swift-6.0-orange?logo=swift&logoColor=white)](https://swift.org)
+[![Swift Package Manager](https://img.shields.io/badge/SPM-compatible-brightgreen)](https://swift.org/package-manager)
+[![Tests](https://img.shields.io/badge/tests-40%20passing-brightgreen)](#testing)
+[![Dependencies](https://img.shields.io/badge/dependencies-none-blue)](#design-principles)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
+[Engines](#the-five-engines) · [Quick start](#quick-start) · [Architecture](#architecture) · [Testing](#testing) · [Roadmap](#roadmap) · [Author](#author)
+
+</div>
 
 An app store looks like a grid of icons. Underneath it is a set of hard,
 quiet problems: metadata that must validate identically for every
@@ -134,4 +146,17 @@ thresholds, label section exclusivity, and privacy expansion diffs.
 
 MIT — see [LICENSE](LICENSE).
 
-Built by [Ahmed Farag](https://github.com/bashmohandes-ahmed).
+## Author
+
+Built by **Ahmed Farag** — Computer & Telecommunication Engineering student at Mansoura National University, working across Swift/iOS platform engineering, backend systems (Go, Python), and cloud.
+
+| | |
+|---|---|
+| 🌐 Portfolio | [bashmohandes-ahmedgithubio.vercel.app](https://bashmohandes-ahmedgithubio.vercel.app) |
+| 🐙 GitHub | [github.com/bashmohandes-ahmed](https://github.com/bashmohandes-ahmed) |
+| 💼 LinkedIn | [linkedin.com/in/ahmed-f-208266329](https://www.linkedin.com/in/ahmed-f-208266329/) |
+| 🧩 LeetCode | [leetcode.com/u/bashmohandes-ahmed](https://leetcode.com/u/bashmohandes-ahmed/) |
+
+More platform-style projects: [PulseMesh](https://github.com/bashmohandes-ahmed/pulsemesh) (distributed telemetry), [PayLedger](https://github.com/bashmohandes-ahmed/payledger) (double-entry ledger in Go), [SouqSphere](https://souqsphere.vercel.app) (marketplace), [Farag Hotel](https://bashmohandes-ahmed.github.io/Farag-Hotel/) (hotel platform).
+
+*Open to internships and referrals in platform, backend, and iOS engineering.*
