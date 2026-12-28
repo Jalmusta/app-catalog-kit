@@ -4,6 +4,14 @@ All notable changes to this project are documented here.
 Format follows [Keep a Changelog](https://keepachangelog.com/);
 versioning follows [Semantic Versioning](https://semver.org/).
 
+## [Unreleased]
+
+### Added
+- `CatalogCore`: `CatalogDiff` — deterministic, field-level diffs
+  between catalog snapshots (added/removed/changed listings, with
+  price, age-rating, territory, locale and metadata changes told
+  apart). See `docs/catalog-diff.md`.
+
 ## [0.1.0] - 2026-12-26
 
 ### Added
